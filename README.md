@@ -77,17 +77,6 @@ An autonomous AI voice-and-screen desktop agent built & tested on an everyday **
 
 ---
 
-### 💼 Experience Timeline
-
-- **Sr Cloud Engineer (SRE & DevOps)** — *Onward Technologies* · `12/2025 – Present` · Bengaluru
-- **Operation Engineer (Cloud & DevOps)** — *Lancesoft India* · `07/2023 – 12/2025` · Bengaluru
-- **Centre Consultant** — *CRISIL Foundation* · `09/2021 – 07/2023` · Kashmir
-- **Computer Systems Engineer** — *Bitz 365* · `03/2017 – 09/2021` · Kashmir
-
-**Education:** B.Tech in Electronics & Communication — WBUT, West Bengal (2016)
-
----
-
 ### 📈 GitHub Activity
 
 <p align="center">
