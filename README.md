@@ -42,9 +42,9 @@ An autonomous AI voice-and-screen desktop agent built & tested on an everyday **
 | **Performance & Latency** | Local WAV silence trimming (**−84%** payload), persistent TLS keep-alive pool (**−495 ms** STT), `0.70s` VAD cutoff, zero-API local action router | Profiling, network optimization, caching |
 | **Systems Accuracy** | Fixed Windows 11 centered-taskbar shift bug with live window-signature cache invalidation & rounded `SendInput` mapping (**0–1 px** error) | Win32 APIs, UIA accessibility trees, DPI math |
 | **Security by Design** | `WDA_EXCLUDEFROMCAPTURE` (`0x11`), local password-manager blackout pre-encoding, OS keyring vault, `Esc × 2` non-blocking kill switch | Least privilege, secret hygiene, defense in depth |
-| **Testability & DX** | Built-in stdio **MCP server** (`freefall_win.igris_mcp`), Diagnostics tab, phone remote over token-protected Wi-Fi, **27/27 pytest tests** | Protocol design, automated testing, observability |
+| **Testability & DX** | Built-in stdio **MCP server** (`zero_app.igris_mcp`), Diagnostics tab, phone remote over token-protected Wi-Fi, **27/27 pytest tests** | Protocol design, automated testing, observability |
 
-*Powered by the open-source [Freefall](https://github.com/walidboulanouar/freefall) brain engine (MIT).*
+*100% standalone native Python multi-provider engine — Gemini, NVIDIA Nemotron, OpenRouter, and Ollama.*
 
 ---
 
